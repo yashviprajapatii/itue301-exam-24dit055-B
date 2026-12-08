@@ -55,3 +55,37 @@ Initial frontend and backend setup completed.
 
 DoctorPanel is loaded separately using React.lazy() and Suspense.
 
+
+## Task 3: Express APIs, JWT Authentication and Middleware
+
+- Implemented user registration and login APIs.
+- Used bcryptjs to hash passwords securely.
+- Implemented JWT-based authentication.
+- Created middleware to verify authentication tokens.
+- Implemented protected API routes.
+
+### Conclusion
+Successfully implemented REST APIs with password hashing and JWT authentication. Protected routes using authentication middleware.
+
+## Task 4: MongoDB and Mongoose Integration
+
+- Connected the backend with MongoDB.
+- Created User and Appointment Mongoose models.
+- Implemented database operations using Mongoose.
+- Added appointment booking and validation.
+- Prevented duplicate appointment bookings.
+
+### Conclusion
+Successfully integrated MongoDB with the MediSlot backend using Mongoose. Implemented database models and appointment booking operations.
+
+## Task 5: Caching, EventEmitter and Performance
+
+- Implemented in-memory caching using NodeCache.
+- Used a cache duration of 60 seconds.
+- Implemented Node.js EventEmitter for appointment booking events.
+- Added request performance measurement.
+- Logged API response time in the backend terminal.
+
+### Conclusion
+Successfully implemented caching, event handling and request performance measurement to improve backend efficiency.
+
